@@ -5,10 +5,6 @@
 # Add packages from conda-forge under "dependencies:"
 # Packages from PyPI should be added under "pip:"
 
-# Make sure you keep the "$LITHOPS" package if you want to use lithops.
-# After saving the file, please click "Yes" on the rebuild runtime notification,
-# then wait for the runtime build to finish.
-
 name: base
 channels:
   - conda-forge
@@ -18,5 +14,5 @@ dependencies:
   - ipywidgets
   - git
 
-  - pip:
-    - $LITHOPS
+  # Polars packages
+  - polars
