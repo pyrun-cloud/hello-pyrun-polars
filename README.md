@@ -13,7 +13,7 @@ Welcome to the PyRun Polars example pipeline! This repository contains a simple 
 
 ## Running the Example
 
-To run the pipeline and see Polars in action, execute the following command in your terminal:
+To run the pipeline and see Polars in action, only execute the following command in your terminal:
 
 ```bash
 python example.py
